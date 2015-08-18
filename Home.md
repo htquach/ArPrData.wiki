@@ -4,7 +4,7 @@
 
 ArPrData is an application that execute the scheduled commands on a given database connection.  Its main objective is to run the archive data statement then the purge data statement.  This application is written in Python.
 
-## Requirement Software
+## Required Software
 
 * **Python 2.7** -- Main programming language for this application
 * **SQLAlchemy 1.0.8** -- A relational database abstraction layer 
